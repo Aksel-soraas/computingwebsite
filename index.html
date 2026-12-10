@@ -104,7 +104,9 @@
 		var hour = new Date().getHours();
 		var greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
 		document.getElementById("welcome").textContent = greeting + "! Welcome to Ariunaa's Beach Resort!";
-
+		window.addEventListener("load", function () {
+			alert(greeting + "! Welcome to Ariunaa's Beach Resort!");
+		});
 		// Stay calculator (takes user input)
 		function calcStay() {
 			var select = document.getElementById("roomType");
